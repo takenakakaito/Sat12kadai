@@ -9,10 +9,7 @@ public class PlayerManager : MonoBehaviour
     //移動量
     private const float _scalar = 0.1f;
 
-    //角速度
-    private const float _angularVelocity = 3.0f;
-    //移動ベクトル
-    private Vector2 _vector2 = new Vector2(_scalar, 0);
+   
 
     private void Awake()
     {
@@ -20,8 +17,7 @@ public class PlayerManager : MonoBehaviour
         Application.targetFrameRate = 60;
     }
 
-    
-
+   
     // Update is called once per frame
     void Update()
     {
@@ -43,5 +39,7 @@ public class PlayerManager : MonoBehaviour
         pos.z += _vector.z;
         //座標を更新
         transform.position = pos;
+
+       
     }
 }
